@@ -157,7 +157,7 @@ Open an issue on GitHub: use [LarpGram issues](https://github.com/d0-pamine/Larp
 
 ## Part of LarpGram
 
-- 🌍 **Website:** [217.18.90.81:2401](http://217.18.90.81:2401)
+- 🌍 **Website:** [larpgram.ir](http://larpgram.ir)
 - 📦 **Android releases:** [d0-pamine/LarpGram-android-client](https://github.com/d0-pamine/LarpGram-android-client/releases)
 - 🐞 **Issues & feedback:** [d0-pamine/LarpGram/issues](https://github.com/d0-pamine/LarpGram/issues)
 - 🏢 **GitHub:** [@d0-pamine](https://github.com/d0-pamine)
