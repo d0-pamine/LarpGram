@@ -28,11 +28,11 @@ LarpGram is a fast, familiar messenger for private chats, communities, media, an
 Every official build is published through GitHub Releases. **Android is the only public build right now** — the other platforms will appear here as soon as they ship.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-coming%20soon-0078D6?style=for-the-badge&amp;labelColor=0b1024&amp;logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTAgMGgxMS41djExLjVIMHpNMTIuNSAwSDI0djExLjVIMTIuNXpNMCAxMi41aDExLjVWMjRIMHpNMTIuNSAxMi41SDI0VjI0SDEyLjV6Ii8+PC9zdmc+&amp;logoColor=white" alt="LarpGram for Windows — coming soon">
-  <img src="https://img.shields.io/badge/macOS-coming%20soon-1f2937?style=for-the-badge&amp;labelColor=0b1024&amp;logo=apple&amp;logoColor=white" alt="LarpGram for macOS — coming soon">
-  <img src="https://img.shields.io/badge/Linux-coming%20soon-D97706?style=for-the-badge&amp;labelColor=0b1024&amp;logo=linux&amp;logoColor=white" alt="LarpGram for Linux — coming soon">
+  <img src="https://img.shields.io/badge/Windows-soon-0078D6?style=for-the-badge&amp;labelColor=0b1024&amp;logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTAgMGgxMS41djExLjVIMHpNMTIuNSAwSDI0djExLjVIMTIuNXpNMCAxMi41aDExLjVWMjRIMHpNMTIuNSAxMi41SDI0VjI0SDEyLjV6Ii8+PC9zdmc+&amp;logoColor=white" alt="LarpGram for Windows — coming soon">
+  <img src="https://img.shields.io/badge/macOS-soon-1f2937?style=for-the-badge&amp;labelColor=0b1024&amp;logo=apple&amp;logoColor=white" alt="LarpGram for macOS — coming soon">
+  <img src="https://img.shields.io/badge/Linux-soon-D97706?style=for-the-badge&amp;labelColor=0b1024&amp;logo=linux&amp;logoColor=white" alt="LarpGram for Linux — coming soon">
   <a href="https://github.com/d0-pamine/LarpGram-android-client/releases/latest"><img src="https://img.shields.io/github/v/release/d0-pamine/LarpGram-android-client?style=for-the-badge&amp;label=Download%20for%20Android&amp;labelColor=0b1024&amp;color=22c55e&amp;logo=android&amp;logoColor=white" alt="Download LarpGram for Android"></a>
-  <img src="https://img.shields.io/badge/iOS-coming%20soon-334155?style=for-the-badge&amp;labelColor=0b1024&amp;logo=apple&amp;logoColor=white" alt="LarpGram for iOS — coming soon">
+  <img src="https://img.shields.io/badge/iOS-soon-334155?style=for-the-badge&amp;labelColor=0b1024&amp;logo=apple&amp;logoColor=white" alt="LarpGram for iOS — coming soon">
 </p>
 
 | Platform | Status | Build | Requirements |
